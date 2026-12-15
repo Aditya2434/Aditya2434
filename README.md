@@ -7,7 +7,7 @@ I’m Aditya, a Self-Taught Programmer,AI ML Graduate from [NSHM KNOWLEDGE CAMPU
 - 👯 I’m looking to collaborate on a AI , ML and Web projects.
 - 🤔 I’m looking for help with Deep Learning.
 - 💬 Ask me about Java, Machine Learning, Artificial Intelligence and python
-- 📫 How to reach me: `adityachauhan149@gmail.com`
+- 📫 How to reach me: `imadityachauhan149@gmail.com`
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: You are reading this
 
